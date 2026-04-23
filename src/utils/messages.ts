@@ -1,0 +1,20 @@
+export default {
+    Error_retrieving_categories: 'Error retrieving categories',
+    Parent_category_not_found:'Parent category not found',
+    Error_creating_category:'Error creating category',
+    Category_not_found:'Category not found',
+    Category_cannot_be_parent_of_itself:'Category cannot be parent of itself',
+    Hierarchical_loop_not_allowed:'Hierarchical loop not allowed',
+    Error_updating_category_hierarchy:'Error updating category hierarchy',
+    Cannot_delete_category_because_there_are_associated_products:'Cannot delete category because there are associated products',
+    Category_deleted_successfully:'Category deleted successfully',
+    Error_deleting_category:'Error deleting category',
+    One_or_more_categories_do_not_exist:'One or more categories do not exist',
+    Error_creating_product:'Error creating product',
+    Error_listing_products:'Error listing products',
+    Product_not_found:'Product not found',
+    Error_retrieving_product:'Error retrieving product',
+    Error_updating_product:'Error updating product',
+    Product_deleted_successfully:'Product deleted successfully',
+    Error_deleting_product:'Error deleting product'
+}
